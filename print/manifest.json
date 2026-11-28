@@ -1,0 +1,490 @@
+[
+  {
+    "file": "stl/3D Printed__3D, Eject Button.stl",
+    "size": 770184,
+    "git_blob": "0958de3c8ad7f81b59d97d0a185d7d1a8370ab07",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D, Eject Button.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D, Gauge Surround.stl",
+    "size": 224484,
+    "git_blob": "5d5f6e4ba09a11277e9e3bcdad4fa9bbc6acd1de",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D, Gauge Surround.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D, Gear Middle.stl",
+    "size": 77184,
+    "git_blob": "931beadf5ff9057b807d88d62293af46ab9b5083",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D, Gear Middle.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D, Gear, Knob.stl",
+    "size": 57084,
+    "git_blob": "29d2584a6e5a086c05de9b8f2339f1d529ae2fc5",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D, Gear, Knob.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D, Gear, Needle.stl",
+    "size": 119284,
+    "git_blob": "3c5801a4a6dd585047c33cf065cb7b2f38a91407",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D, Gear, Needle.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D, Lever Left.stl",
+    "size": 146984,
+    "git_blob": "a80ba567896d7aa79a57bdbd8fa0b9935ec371bd",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D, Lever Left.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D, Lever, Right.stl",
+    "size": 146984,
+    "git_blob": "37628d66bba9a5316da5e92727c3753f97ca657d",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D, Lever, Right.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D, Macro Knob Cover.stl",
+    "size": 225484,
+    "git_blob": "e0751c661d89350f862b4fc8ff59cc8dd00daf73",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D, Macro Knob Cover.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D, Push Arm.stl",
+    "size": 265284,
+    "git_blob": "f2f519270c52a1f845a3f8993cd00ff405349014",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D, Push Arm.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D, Select Button.stl",
+    "size": 149884,
+    "git_blob": "15ef52b8a3dd777409a12e202ccf2dbdc5f5ac69",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D, Select Button.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D, Selection Wheel, D-Pin.stl",
+    "size": 70584,
+    "git_blob": "8550fc684aab0fd60a069254ecdf64df8c5a59bb",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D, Selection Wheel, D-Pin.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D, Selection Wheel.stl",
+    "size": 476984,
+    "git_blob": "ed74befd67046a910f6fda2007ab421d84700387",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D, Selection Wheel.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D,Back,Inside.stl",
+    "size": 11123684,
+    "git_blob": "245769514a770ab19589beb43cd43ddd5e69f40f",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D,Back,Inside.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D,Back.stl",
+    "size": 5617884,
+    "git_blob": "ec34e65d58823407b333da07516b5118cf392e25",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D,Back.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D,Caddy.stl",
+    "size": 895884,
+    "git_blob": "ea507059e0ecc10908482ecfe0d11d28914259cc",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D,Caddy.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D,Front,Inside.stl",
+    "size": 11637884,
+    "git_blob": "9db52c75727eb627e76743ecda6691e969c8a0f6",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D,Front,Inside.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D,Front.stl",
+    "size": 10082884,
+    "git_blob": "a924635c81f81288663c54a23b7482c0c8794044",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D,Front.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D,Hinge.stl",
+    "size": 149684,
+    "git_blob": "040361d514a6868dd4291b309b058129bf538391",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D,Hinge.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D,LCD,Backplate.stl",
+    "size": 244284,
+    "git_blob": "aae09bd94d3d626a52b2351726f17f809fb53dbd",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D,LCD,Backplate.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D,Latch Arm 1.stl",
+    "size": 902184,
+    "git_blob": "a88084d3028af51b65976efaf836b05f419669c8",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D,Latch Arm 1.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D,Latch Arm 2.stl",
+    "size": 1027184,
+    "git_blob": "ff99a70bfd9797c1cea3f1ab23403d48f929a5ff",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D,Latch Arm 2.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D,Latch, Right.stl",
+    "size": 428984,
+    "git_blob": "e1963a65aee01fce309885483f70c7d789bd300e",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D,Latch, Right.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D,Latch,Left.stl",
+    "size": 433984,
+    "git_blob": "1155b4075cbd2d97eb094aeece293a0d9ab07643",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D,Latch,Left.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D,Link Cable,Black.stl",
+    "size": 1770384,
+    "git_blob": "dbde28b1f630dda5f6627704122220f6c8bdca9e",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D,Link Cable,Black.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D,Link Cable,White.stl",
+    "size": 2327784,
+    "git_blob": "82762509d944d371b8dc4782c2c9b68565637725",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D,Link Cable,White.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D,Macro Knob.stl",
+    "size": 1267884,
+    "git_blob": "4da35f6dc86e93df524b5e0813f21c05f77bc954",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D,Macro Knob.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D,Nav Knob.stl",
+    "size": 149984,
+    "git_blob": "ba4c401d31da9c0550b08010d2051de0635d294b",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D,Nav Knob.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D,Radio Knob.stl",
+    "size": 574284,
+    "git_blob": "64dfd90ab05df24d615f8b35a6c65eaa81d6cbb3",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D,Radio Knob.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D,Reel,Pawl.stl",
+    "size": 33684,
+    "git_blob": "a73b330c3d2da29826c58f61d9d5d70ee0494fce",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D,Reel,Pawl.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D,Reel.stl",
+    "size": 1342684,
+    "git_blob": "00317707ff8bec7046c6548a901a041eca94c50c",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D,Reel.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D,Release Button.stl",
+    "size": 421984,
+    "git_blob": "57af1e5cb9533ea54ae7445f8ed0c9524b588d25",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D,Release Button.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D,Stand,Arm1.stl",
+    "size": 795584,
+    "git_blob": "1ad7fc40dc41e8b5a7b92b6fab300f7363aa48be",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D,Stand,Arm1.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D,Stand,Arm2.stl",
+    "size": 1293684,
+    "git_blob": "3716023c59f340893cd439e662da5fd94da2f619",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D,Stand,Arm2.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D,Stand,Base.stl",
+    "size": 3812184,
+    "git_blob": "42f921cb4a82bd0533b701ac9d8afde03029f497",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D,Stand,Base.stl"
+    ]
+  },
+  {
+    "file": "stl/3D Printed__3D,Volume Knob.stl",
+    "size": 611284,
+    "git_blob": "a6b0e5f949addbc6b4b44b0f78678d1ecb84dfa8",
+    "sources": [
+      "cad/zapwizard_unfinished/3D Printed/3D,Volume Knob.stl"
+    ]
+  },
+  {
+    "file": "stl/Holotape_Common CAD__3D,Holotape,Door.stl",
+    "size": 725884,
+    "git_blob": "3e88b04a91789b89e61fc9ca14c3d4e42be91bd2",
+    "sources": [
+      "cad/zapwizard_unfinished/Holotape/Common CAD/3D,Holotape,Door.stl"
+    ]
+  },
+  {
+    "file": "stl/Holotape_Full CAD__3D,Holotape,Full,Main.stl",
+    "size": 1124084,
+    "git_blob": "0b2f59c6b513fcb0d9ab1305b0b38e9aa4c9b80d",
+    "sources": [
+      "cad/zapwizard_unfinished/Holotape/Full CAD/3D,Holotape,Full,Main.stl"
+    ]
+  },
+  {
+    "file": "stl/Holotape_Full CAD__3D,Holotape,Full,Orange.stl",
+    "size": 1267284,
+    "git_blob": "d922ae1878ec0f2cd1e4dbcae4840fdd073b4283",
+    "sources": [
+      "cad/zapwizard_unfinished/Holotape/Full CAD/3D,Holotape,Full,Orange.stl"
+    ]
+  },
+  {
+    "file": "stl/Holotape_Full CAD__3D,Holotape,Full,Spindle,Bottom.stl",
+    "size": 471084,
+    "git_blob": "e118784198a6b8aaf6bf45612132b76ec151da11",
+    "sources": [
+      "cad/zapwizard_unfinished/Holotape/Full CAD/3D,Holotape,Full,Spindle,Bottom.stl"
+    ]
+  },
+  {
+    "file": "stl/Holotape_Full CAD__3D,Holotape,Full,Spindle,Top.stl",
+    "size": 111184,
+    "git_blob": "bb4b95abdda0df4d5fabec09862fc5631ef42f32",
+    "sources": [
+      "cad/zapwizard_unfinished/Holotape/Full CAD/3D,Holotape,Full,Spindle,Top.stl"
+    ]
+  },
+  {
+    "file": "stl/Holotape_Prop CAD__3D,Holotape,Game Label Part.stl",
+    "size": 249784,
+    "git_blob": "ae95a03d9ce0a83ea73378ec0a9d1a1e7c5eae68",
+    "sources": [
+      "cad/zapwizard_unfinished/Holotape/Prop CAD/3D,Holotape,Game Label Part.stl"
+    ]
+  },
+  {
+    "file": "stl/Holotape_Prop CAD__3D,Holotape,PropVer,Main Body.stl",
+    "size": 1365984,
+    "git_blob": "9a05978b91a3aef206aa9fdc2978c8e43431fb62",
+    "sources": [
+      "cad/zapwizard_unfinished/Holotape/Prop CAD/3D,Holotape,PropVer,Main Body.stl"
+    ]
+  },
+  {
+    "file": "stl/Holotape_Prop CAD__3D,Holotape,PropVer,Orange Part.stl",
+    "size": 1155784,
+    "git_blob": "2ca7b15e6666cf7cb5ba9f9ac00f692ce5403f0f",
+    "sources": [
+      "cad/zapwizard_unfinished/Holotape/Prop CAD/3D,Holotape,PropVer,Orange Part.stl"
+    ]
+  },
+  {
+    "file": "stl/Holotape_Prop CAD__3D,Holotape,PropVer,Spindle.stl",
+    "size": 142684,
+    "git_blob": "67f7d68b745898acc201d40523a7b581bdad89e1",
+    "sources": [
+      "cad/zapwizard_unfinished/Holotape/Prop CAD/3D,Holotape,PropVer,Spindle.stl"
+    ]
+  },
+  {
+    "file": "stl/Laser-Cut__Laser, RAD Guage, Spacer.stl",
+    "size": 27484,
+    "git_blob": "8bc110ad6b6c10bada3a4b7345f81551b59f965b",
+    "sources": [
+      "cad/zapwizard_unfinished/Laser-Cut/Laser, RAD Guage, Spacer.stl"
+    ]
+  },
+  {
+    "file": "stl/Laser-Cut__Laser, Radio Gauge, Needle Spacer.stl",
+    "size": 39684,
+    "git_blob": "6b3c5efa49a5d46accce2b7799548dabe186d4ee",
+    "sources": [
+      "cad/zapwizard_unfinished/Laser-Cut/Laser, Radio Gauge, Needle Spacer.stl"
+    ]
+  },
+  {
+    "file": "stl/Laser-Cut__Laser,LCD Cover.stl",
+    "size": 965384,
+    "git_blob": "69dbaedce9af1aeba6d80749a0729faf0ee41782",
+    "sources": [
+      "cad/zapwizard_unfinished/Laser-Cut/Laser,LCD Cover.stl"
+    ]
+  },
+  {
+    "file": "stl/Laser-Cut__Laser,Pip-Boy Logo.stl",
+    "size": 64684,
+    "git_blob": "0547051b6fda2a3ccc24c8f9a030f89ea7cfb3f5",
+    "sources": [
+      "cad/zapwizard_unfinished/Laser-Cut/Laser,Pip-Boy Logo.stl"
+    ]
+  },
+  {
+    "file": "stl/Laser-Cut__Laser,RAD Guage, Cover Acrylic.stl",
+    "size": 26284,
+    "git_blob": "ad1db0661eaf412e07ff6e89e6a2aba34306a3f2",
+    "sources": [
+      "cad/zapwizard_unfinished/Laser-Cut/Laser,RAD Guage, Cover Acrylic.stl"
+    ]
+  },
+  {
+    "file": "stl/Laser-Cut__Laser,RAD Guage, Printed Acrylic.stl",
+    "size": 34084,
+    "git_blob": "29fa765677fa3bda45a9d823fdffcc07cca720c0",
+    "sources": [
+      "cad/zapwizard_unfinished/Laser-Cut/Laser,RAD Guage, Printed Acrylic.stl"
+    ]
+  },
+  {
+    "file": "stl/Laser-Cut__Laser,Radio Gauge, LED Spacer.stl",
+    "size": 48284,
+    "git_blob": "4e876cf8600455c56176d7239d0dd613b1605f48",
+    "sources": [
+      "cad/zapwizard_unfinished/Laser-Cut/Laser,Radio Gauge, LED Spacer.stl"
+    ]
+  },
+  {
+    "file": "stl/Laser-Cut__Laser,Radio Guage Cover.stl",
+    "size": 31884,
+    "git_blob": "c57d205d1bd400b55efd26c1a2e48e6cf8e5e8db",
+    "sources": [
+      "cad/zapwizard_unfinished/Laser-Cut/Laser,Radio Guage Cover.stl"
+    ]
+  },
+  {
+    "file": "stl/Laser-Cut__Laser,Radio Guage.stl",
+    "size": 31884,
+    "git_blob": "f1e92d9802762c199b3cc8cd987eea4455a0528f",
+    "sources": [
+      "cad/zapwizard_unfinished/Laser-Cut/Laser,Radio Guage.stl"
+    ]
+  },
+  {
+    "file": "stl/Ref__Red,Front Pad.stl",
+    "size": 2594684,
+    "git_blob": "9faa0c324c2323c296c3cd91f269c06382a27e2b",
+    "sources": [
+      "cad/zapwizard_unfinished/Ref/Red,Front Pad.stl"
+    ]
+  },
+  {
+    "file": "stl/Ref__Ref,Back,Padding.stl",
+    "size": 2664384,
+    "git_blob": "cb14edd5dd0b92087448e028b8ba07d977af0a35",
+    "sources": [
+      "cad/zapwizard_unfinished/Ref/Ref,Back,Padding.stl"
+    ]
+  },
+  {
+    "file": "stl/Remote Link__3D, Remote Link, USB Insert.stl",
+    "size": 172984,
+    "git_blob": "527f556ede8bed3b41aeae835600cca1978bb1a7",
+    "sources": [
+      "cad/zapwizard_unfinished/Remote Link/3D, Remote Link, USB Insert.stl"
+    ]
+  },
+  {
+    "file": "stl/Remote Link__3D, Remote Link,Center.stl",
+    "size": 3231084,
+    "git_blob": "72f2459756d04746fa73154cd4f935fe09e079f4",
+    "sources": [
+      "cad/zapwizard_unfinished/Remote Link/3D, Remote Link,Center.stl"
+    ]
+  },
+  {
+    "file": "stl/Remote Link__3D, Remote Link,Game Accurate Insert.stl",
+    "size": 42584,
+    "git_blob": "e2769324d33fee0159b5d9e1a8fe658313749319",
+    "sources": [
+      "cad/zapwizard_unfinished/Remote Link/3D, Remote Link,Game Accurate Insert.stl"
+    ]
+  },
+  {
+    "file": "stl/Remote Link__3D, Remote Link,Surround.stl",
+    "size": 1668084,
+    "git_blob": "46f63756d161cf9d2c7970fb959aa5445074ac19",
+    "sources": [
+      "cad/zapwizard_unfinished/Remote Link/3D, Remote Link,Surround.stl"
+    ]
+  },
+  {
+    "file": "stl/Remote Link__Laser Cut, Remote Link, Light.stl",
+    "size": 421484,
+    "git_blob": "cc1fb3224318ab2155fda7f13f264fcfd5d6473a",
+    "sources": [
+      "cad/zapwizard_unfinished/Remote Link/Laser Cut, Remote Link, Light.stl"
+    ]
+  },
+  {
+    "file": "stl/Remote Link__Laser Cut, Remote Link, Wall Mount Bracket.stl",
+    "size": 184884,
+    "git_blob": "fc569a2e02a16ec833d557b5f147110d7d5e40d6",
+    "sources": [
+      "cad/zapwizard_unfinished/Remote Link/Laser Cut, Remote Link, Wall Mount Bracket.stl"
+    ]
+  }
+]
