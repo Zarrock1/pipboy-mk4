@@ -1,5 +1,7 @@
 # Pip-Boy 3000 Mk IV — рабочие заметки
 
+Здесь собраны сведения из проекта ZapWizard и прежние варианты сборки. Комплектующие для текущей FDM-версии перечислены в [заметках по электронике](../hardware/README.md).
+
 Форк [zapwizard/pypboy](https://github.com/zapwizard/pypboy) + архив CAD/печати проекта ZapWizard (Joshua Driggs).
 
 ## Источники
